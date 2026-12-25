@@ -32,7 +32,7 @@
     "cli"
   ],
   "license": "MIT",
-  "author": "Nikolas Sapalidis <business.nikolas.sapalidis@gmail.com>",
+  "author": "Nikolas Sapalidis <nikolas@nikolassapalidis.tech>",
   "files": [
     "dist",
     "README.md",
